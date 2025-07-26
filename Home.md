@@ -14,8 +14,7 @@ Welcome to the Voxtral-AI-Demo-Local-Interface wiki!
   - Audio-based question answering and summarization using large (~32k tokens) context windows
   - Voice-triggered function-calling (e.g., “add this to to-do list”)
   - Automatic multilingual language detection
-  - Speech translation capabilities ([source](https://medium.com/@roobia/voxtral-the-new-gold-standard-in-open-source-speech-ai-104a4ce237d8))
-
+  - Speech translation capabilities 
 
 ---
 
